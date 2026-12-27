@@ -1,0 +1,49 @@
+{
+  "slug": "agency-studio-os",
+  "title": "Agency Studio OS",
+  "sourceRepo": "https://github.com/rahmanef63/template-agency-studio-os",
+  "sourceCommit": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+  "proposedTargetBranch": "staging",
+  "starterLineage": {
+    "repo": "https://github.com/rahmanef63/template-svelte-rust-starter",
+    "commit": "8ca1be2550b7b9fbfb7f972d8bcaa5c8794cd70d"
+  },
+  "portalListed": true,
+  "legacyLiveDemoSeparate": "https://agency-studio-os.vercel.app",
+  "runtimeRequirements": {
+    "rustBackend": "brand-pilot",
+    "systemLibs": [
+      "libwebp7"
+    ],
+    "node": ">=26.0.0",
+    "bun": "1.5.0",
+    "singleTemplateEnv": "PILOT_TEMPLATE=agency-studio-os"
+  },
+  "schemaTables": {
+    "v1Count": 13,
+    "uncoveredCount": 3,
+    "v2TotalCount": 16,
+    "v1Tables": [
+      "agencyProjects",
+      "agencyClients",
+      "agencyServices",
+      "agencyLeads",
+      "agencyArticles",
+      "agencyTeam",
+      "agencyComments",
+      "agencySubscribers",
+      "agencyNewsletters",
+      "agencyAiConfig",
+      "pages",
+      "landingSections",
+      "siteSettings"
+    ],
+    "uncoveredTables": [
+      "agencyProcessSteps",
+      "comment_threads",
+      "notion_docs"
+    ]
+  },
+  "paymentFeature": false,
+  "releaseState": "local-staging-prep-only"
+}

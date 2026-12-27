@@ -1,0 +1,13 @@
+{
+  "repo": "rahmanef63/template-agency-studio-os",
+  "slug": "agency-studio-os",
+  "foreignSlug": "personal-brand-os",
+  "title": "Agency Studio OS",
+  "baseMainSha": "6c55123f8bb4cf4f17f8a8c902d8f56221fa1966",
+  "candidateSourceCommit": "8c2741f",
+  "branch": "staging",
+  "additivePath": "svelte-rust-candidate",
+  "licenseAdded": false,
+  "priorCandidate": "a2ce0bfceecd560e731cb6a24c1d0cae1242ff54",
+  "repositoryId": 1256522119
+}
